@@ -1,4 +1,4 @@
 https://example.com
-version: 2
+version: 1
 Testing1.
 Testing2.
