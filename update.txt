@@ -1,4 +1,4 @@
-https://www.mediafire.com/file/uzj5qazl9acai8s/DeezCord.exe/file
-version: 4
-Ghassan
-USSO
+https://www.mediafire.com/file/57akkn451l25puz/DeezCord.exe/file
+version: 5
+New Stable Version with Soundboard and Watch Together fixed (Hopefully)
+Sharmouta
