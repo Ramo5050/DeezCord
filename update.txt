@@ -1,4 +1,4 @@
-https://www.mediafire.com/file/57akkn451l25puz/DeezCord.exe/file
+https://www.mediafire.com/file/lcylqnquqb489me/DeezCord.exe/file
 version: 5
-New Stable Version with Soundboard and Watch Together fixed (Hopefully)
+Bug Fixes & Discord call panel: Grid-Based -> Pfp-Based
 Sharmouta
